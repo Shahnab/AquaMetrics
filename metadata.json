@@ -1,0 +1,5 @@
+{
+  "name": "AquaDash",
+  "description": "A 3D dashboard with a fluid water effect that diffuses into a bar chart on hover.",
+  "requestFramePermissions": []
+}
